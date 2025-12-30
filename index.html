@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mastering Narrative Tenses</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;1,400&family=Inter:wght@300;400;600&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8fafc;
+            color: #1e293b;
+        }
+        h1, h2, h3 {
+            font-family: 'Merriweather', serif;
+        }
+        .tense-highlight {
+            padding: 2px 4px;
+            border-radius: 4px;
+            font-weight: 600;
+            cursor: help;
+            transition: all 0.2s;
+        }
+        .past-simple { background-color: #bfdbfe; color: #1e3a8a; } /* Blue */
+        .past-continuous { background-color: #bbf7d0; color: #14532d; } /* Green */
+        .past-perfect { background-color: #fef08a; color: #713f12; } /* Yellow */
+        .past-perfect-continuous { background-color: #fbcfe8; color: #831843; } /* Pink */
+        
+        .legend-dot {
+            width: 12px;
+            height: 12px;
+            display: inline-block;
+            border-radius: 50%;
+            margin-right: 6px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="bg-slate-900 text-white p-4 sticky top-0 z-50 shadow-lg">
+        <div class="container mx-auto flex justify-between items-center">
+            <div class="flex items-center gap-2">
+                <i class="fas fa-book-open text-amber-400 text-2xl"></i>
+                <span class="font-bold text-xl tracking-tight">StoryGrammar</span>
+            </div>
+            <div class="hidden md:flex gap-6 text-sm font-medium">
+                <a href="#story" class="hover:text-amber-400 transition">The Story</a>
+                <a href="#analysis" class="hover:text-amber-400 transition">Tense Analysis</a>
+                <a href="#linkers" class="hover:text-amber-400 transition">Narrative Linkers</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="bg-gradient-to-r from-slate-800 to-slate-700 text-white py-16 px-6 text-center">
+        <h1 class="text-4xl md:text-5xl font-bold mb-4">Mastering Narrative Tenses</h1>
+        <p class="text-lg text-slate-300 max-w-2xl mx-auto">
+            Learn how to weave the past together using <span class="text-amber-400">Past Simple</span>, 
+            <span class="text-green-400">Past Continuous</span>, 
+            <span class="text-yellow-400">Past Perfect</span>, and 
+            <span class="text-pink-400">Past Perfect Continuous</span>.
+        </p>
+    </header>
+
+    <div class="container mx-auto px-6 py-12 max-w-5xl">
+
+        <!-- Legend -->
+        <div class="bg-white p-4 rounded-lg shadow-sm border border-slate-200 mb-8 flex flex-wrap gap-4 justify-center text-sm">
+            <div class="flex items-center"><span class="legend-dot bg-blue-200"></span> <strong>Past Simple</strong> (Main Events)</div>
+            <div class="flex items-center"><span class="legend-dot bg-green-200"></span> <strong>Past Continuous</strong> (Background Actions)</div>
+            <div class="flex items-center"><span class="legend-dot bg-yellow-200"></span> <strong>Past Perfect</strong> (Before the Past)</div>
+            <div class="flex items-center"><span class="legend-dot bg-pink-200"></span> <strong>Past Perfect Continuous</strong> (Duration Before Past)</div>
+        </div>
+
+        <!-- The Story Section -->
+        <section id="story" class="mb-16 scroll-mt-24">
+            <div class="bg-white rounded-xl shadow-lg overflow-hidden border border-slate-100">
+                <div class="bg-amber-50 p-4 border-b border-amber-100">
+                    <h2 class="text-2xl font-bold text-slate-800"><i class="fas fa-feather-alt mr-2 text-amber-600"></i> The Mystery of the Old Lighthouse</h2>
+                    <p class="text-sm text-slate-500 italic">Read the story to see the tenses in action.</p>
+                </div>
+                <div class="p-8 leading-relaxed text-lg text-slate-700">
+                    <p class="mb-4">
+                        It was a stormy night in October. The wind <span class="tense-highlight past-continuous">was howling</span> outside, and rain <span class="tense-highlight past-continuous">was beating</span> against the windows. Detective Miller <span class="tense-highlight past-simple">arrived</span> at the old lighthouse just after midnight. He <span class="tense-highlight past-simple">stepped</span> out of his car and <span class="tense-highlight past-simple">looked</span> up at the dark tower.
+                    </p>
+                    <p class="mb-4">
+                        He <span class="tense-highlight past-perfect-continuous">had been investigating</span> this case for three months, but he still <span class="tense-highlight past-perfect">hadn't found</span> the missing keeper. Earlier that day, a local fisherman <span class="tense-highlight past-perfect">had called</span> him. The fisherman <span class="tense-highlight past-simple">claimed</span> he <span class="tense-highlight past-perfect">had seen</span> a light in the tower the night before.
+                    </p>
+                    <p class="mb-4">
+                        Miller <span class="tense-highlight past-simple">pushed</span> open the heavy iron door. Inside, it <span class="tense-highlight past-simple">was</span> quiet. While he <span class="tense-highlight past-continuous">was climbing</span> the spiral stairs, he suddenly <span class="tense-highlight past-simple">noticed</span> a strange smell. Someone <span class="tense-highlight past-perfect-continuous">had been cooking</span> dinner recently! A pot of soup was still warm on the stove. Miller <span class="tense-highlight past-simple">realized</span> the truth: the keeper <span class="tense-highlight past-perfect">had never left</span> the lighthouse.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Analysis Section -->
+        <section id="analysis" class="mb-16 scroll-mt-24">
+            <h2 class="text-3xl font-bold text-slate-800 mb-8 border-l-8 border-slate-800 pl-4">Grammar Breakdown</h2>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                
+                <!-- Past Simple -->
+                <div class="bg-white p-6 rounded-xl shadow-md border-t-4 border-blue-400">
+                    <h3 class="text-xl font-bold text-blue-900 mb-2">1. Past Simple</h3>
+                    <p class="text-sm text-slate-500 mb-4 font-mono">Subject + V2 (ed/irregular)</p>
+                    <p class="text-gray-700 mb-3"><strong>Function:</strong> Used for the main events of the story—actions that happened one after another.</p>
+                    <div class="bg-blue-50 p-3 rounded text-blue-900 italic text-sm">
+                        "Miller <strong>arrived</strong>... he <strong>stepped</strong> out... and <strong>looked</strong> up."
+                    </div>
+                </div>
+
+                <!-- Past Continuous -->
+                <div class="bg-white p-6 rounded-xl shadow-md border-t-4 border-green-400">
+                    <h3 class="text-xl font-bold text-green-900 mb-2">2. Past Continuous</h3>
+                    <p class="text-sm text-slate-500 mb-4 font-mono">Subject + was/were + V-ing</p>
+                    <p class="text-gray-700 mb-3"><strong>Function:</strong> Sets the scene (background info) or describes a longer action interrupted by a shorter one.</p>
+                    <div class="bg-green-50 p-3 rounded text-green-900 italic text-sm">
+                        "The wind <strong>was howling</strong>..." (Setting the scene)<br>
+                        "While he <strong>was climbing</strong>..." (Interrupted action)
+                    </div>
+                </div>
+
+                <!-- Past Perfect -->
+                <div class="bg-white p-6 rounded-xl shadow-md border-t-4 border-yellow-400">
+                    <h3 class="text-xl font-bold text-yellow-900 mb-2">3. Past Perfect Simple</h3>
+                    <p class="text-sm text-slate-500 mb-4 font-mono">Subject + had + V3 (Past Participle)</p>
+                    <p class="text-gray-700 mb-3"><strong>Function:</strong> The "Past of the Past." Actions that happened <em>before</em> the main story events.</p>
+                    <div class="bg-yellow-50 p-3 rounded text-yellow-900 italic text-sm">
+                        "A fisherman <strong>had called</strong> him." (Before he arrived)<br>
+                        "The keeper <strong>had never left</strong>." (Fact true before discovery)
+                    </div>
+                </div>
+
+                <!-- Past Perfect Continuous -->
+                <div class="bg-white p-6 rounded-xl shadow-md border-t-4 border-pink-400">
+                    <h3 class="text-xl font-bold text-pink-900 mb-2">4. Past Perfect Continuous</h3>
+                    <p class="text-sm text-slate-500 mb-4 font-mono">Subject + had been + V-ing</p>
+                    <p class="text-gray-700 mb-3"><strong>Function:</strong> An action happening over a period of time <em>before</em> another past moment. Focuses on duration or a visible result.</p>
+                    <div class="bg-pink-50 p-3 rounded text-pink-900 italic text-sm">
+                        "He <strong>had been investigating</strong> for three months." (Duration)<br>
+                        "Someone <strong>had been cooking</strong>." (Evidence/Result seen in the past)
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Linkers Section -->
+        <section id="linkers" class="scroll-mt-24">
+            <div class="bg-slate-800 text-white rounded-2xl p-8 md:p-12 shadow-2xl">
+                <div class="flex items-center mb-6">
+                    <div class="bg-amber-500 p-3 rounded-full mr-4 text-slate-900">
+                        <i class="fas fa-link text-2xl"></i>
+                    </div>
+                    <div>
+                        <h2 class="text-3xl font-bold">Narrative Linkers</h2>
+                        <p class="text-slate-300">The glue that holds your story together.</p>
+                    </div>
+                </div>
+
+                <div class="grid md:grid-cols-3 gap-6 text-slate-800">
+                    <!-- Time Linkers -->
+                    <div class="bg-white p-5 rounded-lg shadow hover:shadow-xl transition duration-300">
+                        <h4 class="font-bold text-lg mb-3 text-indigo-600 border-b pb-2">Sequencing & Time</h4>
+                        <ul class="space-y-2 text-sm">
+                            <li><span class="font-semibold">At first / Initially:</span> For the beginning.</li>
+                            <li><span class="font-semibold">Meanwhile:</span> Two things happening at once.</li>
+                            <li><span class="font-semibold">Suddenly / All of a sudden:</span> For surprises.</li>
+                            <li><span class="font-semibold">Eventually / In the end:</span> For the conclusion.</li>
+                        </ul>
+                    </div>
+
+                    <!-- Contrast Linkers -->
+                    <div class="bg-white p-5 rounded-lg shadow hover:shadow-xl transition duration-300">
+                        <h4 class="font-bold text-lg mb-3 text-rose-600 border-b pb-2">Contrast & Conflict</h4>
+                        <ul class="space-y-2 text-sm">
+                            <li><span class="font-semibold">However / But:</span> To show a problem.</li>
+                            <li><span class="font-semibold">Although / Even though:</span> To show unexpected results.</li>
+                            <li><span class="font-semibold">Despite:</span> e.g., "Despite the danger..."</li>
+                        </ul>
+                    </div>
+
+                    <!-- Consequence Linkers -->
+                    <div class="bg-white p-5 rounded-lg shadow hover:shadow-xl transition duration-300">
+                        <h4 class="font-bold text-lg mb-3 text-emerald-600 border-b pb-2">Cause & Effect</h4>
+                        <ul class="space-y-2 text-sm">
+                            <li><span class="font-semibold">Because / Since:</span> Explaining reasons.</li>
+                            <li><span class="font-semibold">So / Therefore:</span> Explaining results.</li>
+                            <li><span class="font-semibold">As a result:</span> Formal consequence.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="mt-8 bg-slate-700 p-4 rounded-lg border-l-4 border-amber-500">
+                    <p class="italic text-slate-300 text-sm">
+                        <strong class="text-white not-italic">Teacher Tip:</strong> Don't start every sentence with "Then." Use "After that," "Moments later," or "Before he knew it" to make your writing flow better.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <footer class="bg-slate-900 text-slate-400 text-center py-8 mt-12 text-sm">
+        <p>&copy; 2024 Narrative Grammar Guide. Created for B2 English Students.</p>
+    </footer>
+
+</body>
+</html>
